@@ -20,7 +20,7 @@
 | 👛 **Wallet Manager** | Connect MetaMask, send SHM, generate wallets |
 | ⚙️ **Settings** | Configure networks, gas defaults, preferences |
 
-## 🚀 Quick Start
+## 🚀  Quick Start
 
 ### Prerequisites
 - Node.js 18+
